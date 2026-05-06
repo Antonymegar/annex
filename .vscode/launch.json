@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug pth_factor (C)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/pth_factor",
+      "preLaunchTask": "Build C file",
+      "MIMode": "gdb",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Debug top_articles (C++)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/top_articles",
+      "preLaunchTask": "Build C++ file",
+      "MIMode": "gdb",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build C file",
+      "type": "shell",
+      "command": "gcc",
+      "args": ["pth_factor.c", "-o", "pth_factor", "-g"],
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "Build C++ file",
+      "type": "shell",
+      "command": "g++",
+      "args": ["top_articles.cpp", "-o", "top_articles", "-g"],
+      "group": "build"
+    }
+  ]
+}
